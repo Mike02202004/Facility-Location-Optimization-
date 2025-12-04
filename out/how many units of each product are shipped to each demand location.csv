@@ -1,0 +1,8 @@
+demand_location,product,shipped
+1,Gamma,310.0
+2,Alpha,475.0
+2,Beta,215.0
+2,Gamma,800.0
+3,Beta,490.0
+4,Alpha,110.0
+4,Gamma,266.97

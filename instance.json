@@ -1,0 +1,78 @@
+{
+  "budget": 500000,
+  "facilities": ["A","B","C","D","E"],
+  "demands":    ["1","2","3","4","5","6"],
+  "resources":  ["Steel","Plastic","Energy","Labour"],
+  "products":   ["Alpha","Beta","Gamma"],
+
+  "resource_prices": {
+    "A":{"Steel":5.0,"Plastic":4.0,"Energy":3.5,"Labour":6.0},
+    "B":{"Steel":4.5,"Plastic":4.2,"Energy":3.8,"Labour":6.5},
+    "C":{"Steel":5.2,"Plastic":3.8,"Energy":3.6,"Labour":5.8},
+    "D":{"Steel":4.8,"Plastic":4.5,"Energy":4.0,"Labour":6.2},
+    "E":{"Steel":5.5,"Plastic":3.9,"Energy":3.7,"Labour":6.1}
+  },
+
+  "prod_bounds": {
+    "A": [200,800],
+    "B": [150,1000],
+    "C": [50,600],
+    "D": [250,1200],
+    "E": [180,900]
+  },
+
+  "resource_requirements": {
+    "Alpha": {"Steel":2,"Plastic":3,"Energy":5,"Labour":4},
+    "Beta":  {"Steel":4,"Plastic":1,"Energy":2,"Labour":3},
+    "Gamma": {"Steel":1,"Plastic":4,"Energy":3,"Labour":2}
+  },
+
+  "ship_costs": {
+    "Alpha":4.0,
+    "Beta":3.5,
+    "Gamma":2.0
+  },
+
+  "product_prices": {
+    "1":{"Alpha":65,"Beta":50,"Gamma":42},
+    "2":{"Alpha":60,"Beta":45,"Gamma":55},
+    "3":{"Alpha":48,"Beta":70,"Gamma":38},
+    "4":{"Alpha":80,"Beta":65,"Gamma":42},
+    "5":{"Alpha":55,"Beta":30,"Gamma":25},
+    "6":{"Alpha":90,"Beta":85,"Gamma":40}
+  },
+
+  "product_demand": {
+    "1":{"Alpha":205,"Beta":380,"Gamma":590},
+    "2":{"Alpha":475,"Beta":215,"Gamma":800},
+    "3":{"Alpha":600,"Beta":490,"Gamma":270},
+    "4":{"Alpha":900,"Beta":675,"Gamma":450},
+    "5":{"Alpha":350,"Beta":750,"Gamma":100},
+    "6":{"Alpha":80,"Beta":950,"Gamma":410}
+  },
+
+  "distances": [
+
+    {"facility":"A","demand":"1","dist":120},
+    {"facility":"A","demand":"2","dist":30},
+    {"facility":"A","demand":"4","dist":250},
+
+    {"facility":"B","demand":"1","dist":85},
+    {"facility":"B","demand":"2","dist":60},
+    {"facility":"B","demand":"3","dist":100},
+    {"facility":"B","demand":"4","dist":180},
+
+    {"facility":"C","demand":"3","dist":20},
+    {"facility":"C","demand":"4","dist":80},
+    {"facility":"C","demand":"5","dist":95},
+
+    {"facility":"D","demand":"2","dist":150},
+    {"facility":"D","demand":"4","dist":160},
+    {"facility":"D","demand":"6","dist":180},
+
+    {"facility":"E","demand":"4","dist":140},
+    {"facility":"E","demand":"5","dist":175},
+    {"facility":"E","demand":"6","dist":200}
+
+  ]
+}
